@@ -1,0 +1,8 @@
+# SSL private key
+ssl_certs/key.pem
+
+# Python cache
+__pycache__/
+
+# Virtual environment
+myenv/
